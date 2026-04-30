@@ -1,0 +1,12 @@
+{
+  "watch": ["server.js", "contracts/", "*.js"],
+  "ignore": [
+    "public/metadata/*",
+    "public/nft-images/*",
+    "public/uploads/*",
+    "data/purchases.json",
+    "node_modules/"
+  ],
+  "ext": "js,json,sol",
+  "delay": "1000"
+}
